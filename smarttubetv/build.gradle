@@ -53,8 +53,9 @@ android {
 dependencies {
     implementation fileTree(include: ['*.jar'], dir: 'libs')
 
-    implementation 'androidx.leanback:leanback:' + leanbackXVersion
-    implementation 'androidx.leanback:leanback-preference:' + leanbackXVersion
+    implementation('androidx.leanback:leanback-preference:' + leanbackXVersion) {
+        exclude group: 'androidx.leanback', module: 'leanback'
+    }
     implementation 'androidx.recommendation:recommendation:' + leanbackXVersion
     implementation 'androidx.annotation:annotation:' + annotationXVersion
     implementation 'androidx.recyclerview:recyclerview:' + recyclerviewXVersion
@@ -81,7 +82,7 @@ dependencies {
     androidTestImplementation 'androidx.test.espresso:espresso-core:' + espressoVersion
 
     implementation project(':fragment-1.1.0')
-    implementation project(':leanback-1.0.0')
+    api project(':leanback-1.0.0')
     implementation project(':common')
     implementation project(':sharedutils')
     implementation project(':mediaserviceinterfaces')
