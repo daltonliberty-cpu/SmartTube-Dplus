@@ -72,7 +72,7 @@
             android:exported="true"
             android:launchMode="singleInstance"
             android:configChanges="screenSize|smallestScreenSize|screenLayout|orientation|layoutDirection"
-            android:screenOrientation="unspecified">
+            android:screenOrientation="unspecified" android:theme="@style/App.Theme.Leanback.Browse">
             <!-- Process intents from other apps -->
             <intent-filter>
                 <action android:name="android.intent.action.VIEW"/>
@@ -143,19 +143,19 @@
             android:name="com.liskovsoft.smartyoutubetv2.tv.ui.browse.BrowseActivity"
             android:launchMode="singleInstance"
             android:configChanges="screenSize|smallestScreenSize|screenLayout|orientation|layoutDirection"
-            android:screenOrientation="unspecified"/>
+            android:screenOrientation="unspecified"/ android:theme="@style/App.Theme.Leanback.Browse">
 
         <activity
             android:name="com.liskovsoft.smartyoutubetv2.tv.ui.channel.ChannelActivity"
             android:launchMode="singleInstance"
             android:configChanges="screenSize|smallestScreenSize|screenLayout|orientation|layoutDirection"
-            android:screenOrientation="unspecified"/>
+            android:screenOrientation="unspecified"/ android:theme="@style/App.Theme.Leanback.Browse">
 
         <activity
             android:name="com.liskovsoft.smartyoutubetv2.tv.ui.channeluploads.ChannelUploadsActivity"
             android:launchMode="singleInstance"
             android:configChanges="screenSize|smallestScreenSize|screenLayout|orientation|layoutDirection"
-            android:screenOrientation="unspecified"/>
+            android:screenOrientation="unspecified"/ android:theme="@style/App.Theme.Leanback.Browse">
 
         <!-- Remove to fix Sony wake up bug? android:turnScreenOn="true" -->
 
@@ -173,7 +173,7 @@
             android:name="com.liskovsoft.smartyoutubetv2.tv.ui.search.tags.SearchTagsActivity"
             android:launchMode="singleInstance"
             android:configChanges="screenSize|smallestScreenSize|screenLayout|orientation|layoutDirection"
-            android:screenOrientation="unspecified"/>
+            android:screenOrientation="unspecified"/ android:theme="@style/App.Theme.Leanback.Browse">
 
         <activity android:name="com.liskovsoft.smartyoutubetv2.tv.ui.signin.SignInActivity"
                   android:launchMode="singleInstance"
@@ -191,7 +191,7 @@
             android:name="com.liskovsoft.smartyoutubetv2.tv.ui.webbrowser.WebBrowserActivity"
             android:launchMode="singleInstance"
             android:configChanges="screenSize|smallestScreenSize|screenLayout|orientation|layoutDirection"
-            android:screenOrientation="unspecified"/>
+            android:screenOrientation="unspecified"/ android:theme="@style/App.Theme.Leanback.Browse">
 
         <!-- BEGIN Launchers (used inside tvQuickActions. Don't rename them or move!) -->
 
@@ -203,7 +203,7 @@
             android:exported="true"
             android:launchMode="singleInstance"
             android:configChanges="screenSize|smallestScreenSize|screenLayout|orientation|layoutDirection"
-            android:screenOrientation="unspecified"/>
+            android:screenOrientation="unspecified"/ android:theme="@style/App.Theme.Leanback.Browse">
 
         <activity
             android:name="com.liskovsoft.smartyoutubetv2.tv.launchers.NewsLauncherActivity"
@@ -213,7 +213,7 @@
             android:exported="true"
             android:launchMode="singleInstance"
             android:configChanges="screenSize|smallestScreenSize|screenLayout|orientation|layoutDirection"
-            android:screenOrientation="unspecified"/>
+            android:screenOrientation="unspecified"/ android:theme="@style/App.Theme.Leanback.Browse">
 
         <activity
             android:name="com.liskovsoft.smartyoutubetv2.tv.launchers.MusicLauncherActivity"
@@ -223,7 +223,7 @@
             android:exported="true"
             android:launchMode="singleInstance"
             android:configChanges="screenSize|smallestScreenSize|screenLayout|orientation|layoutDirection"
-            android:screenOrientation="unspecified"/>
+            android:screenOrientation="unspecified"/ android:theme="@style/App.Theme.Leanback.Browse">
 
         <activity
             android:name="com.liskovsoft.smartyoutubetv2.tv.launchers.GamesLauncherActivity"
@@ -233,7 +233,7 @@
             android:exported="true"
             android:launchMode="singleInstance"
             android:configChanges="screenSize|smallestScreenSize|screenLayout|orientation|layoutDirection"
-            android:screenOrientation="unspecified"/>
+            android:screenOrientation="unspecified"/ android:theme="@style/App.Theme.Leanback.Browse">
 
         <activity
             android:name="com.liskovsoft.smartyoutubetv2.tv.launchers.ChannelsLauncherActivity"
@@ -243,7 +243,7 @@
             android:exported="true"
             android:launchMode="singleInstance"
             android:configChanges="screenSize|smallestScreenSize|screenLayout|orientation|layoutDirection"
-            android:screenOrientation="unspecified"/>
+            android:screenOrientation="unspecified"/ android:theme="@style/App.Theme.Leanback.Browse">
 
         <activity
             android:name="com.liskovsoft.smartyoutubetv2.tv.launchers.SubscriptionsLauncherActivity"
@@ -253,7 +253,7 @@
             android:exported="true"
             android:launchMode="singleInstance"
             android:configChanges="screenSize|smallestScreenSize|screenLayout|orientation|layoutDirection"
-            android:screenOrientation="unspecified"/>
+            android:screenOrientation="unspecified"/ android:theme="@style/App.Theme.Leanback.Browse">
 
         <activity
             android:name="com.liskovsoft.smartyoutubetv2.tv.launchers.HistoryLauncherActivity"
@@ -263,7 +263,7 @@
             android:exported="true"
             android:launchMode="singleInstance"
             android:configChanges="screenSize|smallestScreenSize|screenLayout|orientation|layoutDirection"
-            android:screenOrientation="unspecified"/>
+            android:screenOrientation="unspecified"/ android:theme="@style/App.Theme.Leanback.Browse">
 
         <activity
             android:name="com.liskovsoft.smartyoutubetv2.tv.launchers.PlaylistsLauncherActivity"
@@ -273,7 +273,7 @@
             android:exported="true"
             android:launchMode="singleInstance"
             android:configChanges="screenSize|smallestScreenSize|screenLayout|orientation|layoutDirection"
-            android:screenOrientation="unspecified"/>
+            android:screenOrientation="unspecified"/ android:theme="@style/App.Theme.Leanback.Browse">
 
         <activity
             android:name="com.liskovsoft.smartyoutubetv2.tv.launchers.SearchLauncherActivity"
@@ -283,7 +283,7 @@
             android:exported="true"
             android:launchMode="singleInstance"
             android:configChanges="screenSize|smallestScreenSize|screenLayout|orientation|layoutDirection"
-            android:screenOrientation="unspecified"/>
+            android:screenOrientation="unspecified"/ android:theme="@style/App.Theme.Leanback.Browse">
 
         <!-- END Launchers -->
     </application>
