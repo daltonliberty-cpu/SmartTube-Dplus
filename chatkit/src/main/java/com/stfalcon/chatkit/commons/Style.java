@@ -48,15 +48,15 @@ public abstract class Style {
     }
 
     protected final int getSystemAccentColor() {
-        return getSystemColor(VERSION.SDK_INT >= 21 ? android.androidx.appcompat.R.attr.colorAccent : R.attr.colorAccent);
+        return getSystemColor(VERSION.SDK_INT >= 21 ? android.R.attr.colorAccent : androidx.appcompat.R.attr.colorAccent);
     }
 
     protected final int getSystemPrimaryColor() {
-        return getSystemColor(VERSION.SDK_INT >= 21 ? android.androidx.appcompat.R.attr.colorPrimary : R.attr.colorPrimary);
+        return getSystemColor(VERSION.SDK_INT >= 21 ? android.R.attr.colorPrimary : androidx.appcompat.R.attr.colorPrimary);
     }
 
     protected final int getSystemPrimaryDarkColor() {
-        return getSystemColor(VERSION.SDK_INT >= 21 ? android.androidx.appcompat.R.attr.colorPrimaryDark : R.attr.colorPrimaryDark);
+        return getSystemColor(VERSION.SDK_INT >= 21 ? android.R.attr.colorPrimaryDark : androidx.appcompat.R.attr.colorPrimaryDark);
     }
 
     protected final int getSystemPrimaryTextColor() {
